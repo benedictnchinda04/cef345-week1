@@ -47,7 +47,7 @@ const stockValue = products.reduce(
 
 console.log(`Stock value at buying price: ${stockValue} XAF`);
 
-// Calculate profit per unit
+// Calculate profit earned from selling one unit of a product
 function profitPerUnit(product) {
   return product.sell - product.buy;
 }

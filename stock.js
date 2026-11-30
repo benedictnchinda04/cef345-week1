@@ -31,7 +31,7 @@ const products = [
 ];
 
 // Identify products that need restocking
-const lowStock = products.filter((p) => p.qty <= p.minQty);
+const lowStock = products.filter((p) => p.qty < p.minQty);
 
 console.log("Products to restock:");
 
